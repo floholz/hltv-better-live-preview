@@ -1,0 +1,49 @@
+/* HLTV Live Preview — piggybacks on HLTV's own .matchup-details-* styles. */
+
+.hlp-hidden { display: none !important; }
+
+.hlp-maps .hlp-note {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.6;
+  padding: 4px 0 8px;
+}
+
+/* Map still to be played */
+.hlp-maps .matchup-details-map-score.hlp-pending { opacity: 0.4; }
+
+/* Map in progress */
+.hlp-maps .hlp-live-map .matchup-details-map-score { font-weight: 700; }
+.hlp-maps .hlp-live-map .matchup-details-map-score.hlp-leading,
+.hlp-series .matchup-details-team-score.hlp-leading { color: rgb(9, 193, 0); }
+
+.hlp-maps .hlp-live-map .matchup-details-map-name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.hlp-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgb(252, 29, 29);
+  box-shadow: 0 0 0 0 rgba(252, 29, 29, 0.7);
+  animation: hlp-pulse 1.6s infinite;
+  flex: none;
+}
+
+@keyframes hlp-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(252, 29, 29, 0.6); }
+  70%  { box-shadow: 0 0 0 5px rgba(252, 29, 29, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(252, 29, 29, 0); }
+}
+
+/* Match page: live map box at the top */
+.mapholder .mapname .hlp-live-dot {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 6px 2px 0;
+}
+.mapholder .results .results-team-score.hlp-leading { color: rgb(9, 193, 0); }

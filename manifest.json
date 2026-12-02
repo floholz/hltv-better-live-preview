@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "HLTV Live Preview",
+  "version": "1.0.0",
+  "description": "Adds live map scores to the match preview popups on hltv.org.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.hltv.org/*", "https://hltv.org/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
