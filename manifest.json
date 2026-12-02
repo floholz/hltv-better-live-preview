@@ -1,8 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "HLTV Live Preview",
+  "name": "HLTV Better Live Preview",
   "version": "1.0.0",
-  "description": "Adds live map scores to the match preview popups on hltv.org.",
+  "description": "Live map scores in HLTV match popups and an always-current live map on match pages.",
+  "homepage_url": "https://github.com/floholz/hltv-better-live-preview",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "content_scripts": [
     {
       "matches": ["https://www.hltv.org/*", "https://hltv.org/*"],
